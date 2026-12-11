@@ -1,2 +1,9 @@
-# Protection-des-cosyst-mes-
-Projet universitaire Master 1 protection des écosystèmes 
+# Protection des écosystèmes
+
+Master 1 - Protection des écosystèmes
+
+## Objectif
+Apprendre à utiliser GitHub.
+
+## Projet
+Travail universitaire réalisé dans le cadre du Master 1.
